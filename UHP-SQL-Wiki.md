@@ -12,5 +12,8 @@ Featured
 - Reference
 - How to become a Developer
 
+Design
+
+- Architecture
 
 
